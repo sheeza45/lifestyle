@@ -1,102 +1,77 @@
-import Image from "next/image";
+"use client";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="min-h-screen bg-gradient-to-b from-green-900 via-black to-green-900 text-white px-6 py-10">
+      {/* Header */}
+      <header className="text-center mb-12">
+        <h1 className="text-5xl font-extrabold text-green-400 mb-3">
+          Healthy Lifestyle Guide
+        </h1>
+        <p className="text-lg text-gray-300 italic">
+          Simple steps to live a better life
+        </p>
+        <p className="text-md text-yellow-400 mt-3 font-semibold">
+          ✨ Created by Sheeza Fatima ✨
+        </p>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* Introduction */}
+      <section className="mb-16 max-w-5xl mx-auto">
+        <h2 className="text-3xl font-semibold mb-4 text-green-400">
+          Introduction
+        </h2>
+        <p className="text-gray-300 leading-relaxed">
+          A healthy lifestyle means making choices that improve your physical,
+          mental, and emotional well-being. It involves eating nutritious food,
+          exercising regularly, managing stress, and maintaining a positive
+          mindset. This project gives you easy-to-follow tips for a healthier
+          and happier life.
+        </p>
+      </section>
+
+      {/* Benefits */}
+      <section className="bg-green-900/40 p-6 rounded-xl shadow-lg mb-12">
+        <h3 className="text-2xl font-bold mb-4 text-yellow-400">Benefits of Healthy Living</h3>
+        <ul className="list-disc pl-6 space-y-2 text-gray-300">
+          <li>Boosts energy levels</li>
+          <li>Improves mental health</li>
+          <li>Reduces the risk of diseases</li>
+          <li>Helps maintain a healthy weight</li>
+          <li>Promotes better sleep</li>
+        </ul>
+      </section>
+
+      {/* Daily Routine */}
+      <section className="grid md:grid-cols-2 gap-10 mb-16">
+        <div className="bg-green-900/40 p-6 rounded-xl shadow-lg">
+          <h3 className="text-2xl font-bold mb-3 text-yellow-400">
+            Morning Routine
+          </h3>
+          <ul className="list-disc pl-5 space-y-2 text-gray-300">
+            <li>Wake up early</li>
+            <li>Drink a glass of water</li>
+            <li>Do 15 minutes of exercise</li>
+            <li>Eat a healthy breakfast</li>
+          </ul>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+
+        <div className="bg-green-900/40 p-6 rounded-xl shadow-lg">
+          <h3 className="text-2xl font-bold mb-3 text-yellow-400">
+            Evening Routine
+          </h3>
+          <ul className="list-disc pl-5 space-y-2 text-gray-300">
+            <li>Take a short walk after dinner</li>
+            <li>Avoid heavy meals late at night</li>
+            <li>Practice gratitude or meditation</li>
+            <li>Sleep on time (7–8 hours)</li>
+          </ul>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="mt-16 text-center text-gray-400 border-t border-gray-700 pt-6">
+        <p>© 2025 Healthy Lifestyle Project | Created by Sheeza Fatima</p>
       </footer>
     </div>
   );
